@@ -65,11 +65,10 @@ Pour arrêter l’application, utiliser `Ctrl+C` dans le terminal.
 1. Démarrer l’application avec `mvn spring-boot:run`.
 2. Dans Postman, cliquer sur **Import**.
 3. Importer le fichier `LAB2.postman_collection.json`.
-4. Ouvrir la collection **LAB2 - API Produits Spring Boot**.
+4. Ouvrir la collection **LAB2**.
 5. Exécuter les requêtes dans l’ordre indiqué, de 1 à 9.
 
-La collection utilise `http://localhost:8080` comme URL de base. La création sauvegarde automatiquement l’identifiant du produit dans la variable `productId`. La suppression doit donc être exécutée en dernier.
-
+La collection utilise `http://localhost:8080` comme URL de base
 ## Captures d’écran — exécution dans l’ordre
 
 ### 1. Créer un produit
@@ -165,34 +164,4 @@ src/main/java/com/example/productapi/
 ├── model/            # Modèle Product
 ├── repository/       # Stockage temporaire en mémoire
 └── service/          # Logique métier
-```
-
-## Dépannage
-
-### Maven utilise une mauvaise version de Java
-
-Si Maven affiche `release version 21 not supported`, vérifier la version réellement utilisée :
-
-```bash
-mvn -version
-```
-
-La ligne `Java version` doit afficher Java 21. Si plusieurs JDK sont installés, configurer `JAVA_HOME` vers le JDK 21 avant de relancer Maven.
-
-### Le port 8080 est déjà utilisé
-
-Lancer l’application sur un autre port :
-
-```bash
-mvn spring-boot:run -Dspring-boot.run.arguments=--server.port=8081
-```
-
-Il faut alors remplacer l’URL de base de la collection Postman par `http://localhost:8081`.
-
-### Postman ne reçoit aucune réponse
-
-Vérifier que l’application est toujours active dans le terminal et tester directement :
-
-```bash
-curl http://localhost:8080/api/products
 ```
