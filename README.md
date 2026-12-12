@@ -37,7 +37,7 @@ Les deux commandes doivent indiquer que Maven utilise bien Java 21.
 Ouvrir un terminal dans le dossier du projet :
 
 ```bash
-cd lab2-springboot
+cd lab2
 ```
 
 Télécharger les dépendances, compiler le projet et exécuter les tests :
@@ -64,7 +64,7 @@ Pour arrêter l’application, utiliser `Ctrl+C` dans le terminal.
 
 1. Démarrer l’application avec `mvn spring-boot:run`.
 2. Dans Postman, cliquer sur **Import**.
-3. Importer le fichier `postman/LAB2-Product-API.postman_collection.json`.
+3. Importer le fichier `LAB2.postman_collection.json`.
 4. Ouvrir la collection **LAB2 - API Produits Spring Boot**.
 5. Exécuter les requêtes dans l’ordre indiqué, de 1 à 9.
 
